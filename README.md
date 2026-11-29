@@ -6,7 +6,7 @@ often cause a Go project to pass locally but fail in CI.
 ## Install and run
 
 ```bash
-go install ./cmd/go-project-doctor
+go install github.com/OSM-Crew/go-project-doctor/cmd/go-project-doctor@latest
 go-project-doctor .
 ```
 

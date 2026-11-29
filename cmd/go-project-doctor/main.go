@@ -9,7 +9,7 @@ import (
 	"os"
 	"strings"
 
-	"go-project-doctor/internal/diagnostic"
+	"github.com/OSM-Crew/go-project-doctor/internal/diagnostic"
 )
 
 type stringList []string
