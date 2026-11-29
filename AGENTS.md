@@ -158,6 +158,7 @@ After implementation:
 ## 11. Git and Code Quality
 
 - Use clear and descriptive commit messages.
+- Use `contactshaikhwasim` as the Git author and committer identity for every commit.
 - Avoid committing generated binaries and temporary files.
 - Never commit secrets or credentials.
 - Keep changes focused on a single logical task.
